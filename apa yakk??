@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>fOR You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Hai Indrry Marttiany ❤️</h1>
+    <p>kita kan uda lama deket yaa, kali ini aku mau bilang,.. kalo aku ini sayang dan dari sikap aku ke kamu selama ini kamu juga bisa liat aku kaya gimana hehehe 🤗</p>
+    <h2>Kmau mau ga jalanin ini semua bareng", intinya mau ga jadi pacar akuu ✌️🥹</h2>
+
+    <div class="buttons">
+        <button class="yes">Mau ❤️</button>
+        <button class="no">Gak 🥹</button>
+    </div>
+
+    <p id="response"></p>
+</div>
+
+<script>
+    const yesBtn = document.querySelector(".yes");
+    const yesBtn = document.querySelector(".no");
+    const response = document.getElementById("response");
+
+    yesBtn.addEventListener("click". () => {
+        response.innerHTML = "Yayyy! Maacii sayangg Love You ❤️😍";
+    });
+
+    function moveButton() {
+        const x = Math.random() * 300;
+        const y = Math.random() * 300;
+
+        noBtn.style.position = "absolute";
+        noBtn.style.left = x + "px";
+        noBtn.style.top = y + "px";
+    }
+</script>
+
+</body>
+</html>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    text-align: center;
+}
+
+.container {
+    margin-top: 100px;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    display: inline-block;
+    box-shadow: 0 10px 25px rgba(0,0,0,0,2);
+}
+
+h1 {
+    color: #ff4d6d;
+}
+
+h2 {
+    margin: 20px 0;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.yes {
+    background-color: #28a745;
+    color: white;
+}
+
+.no {
+    background-color: #dc3545;
+    color: white;
+}
+
+#resnponse {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+}
